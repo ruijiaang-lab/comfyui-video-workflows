@@ -1,0 +1,579 @@
+{
+  "last_node_id": 5,
+  "last_link_id": 4,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "APIcaller_Settings",
+      "pos": [
+        20,
+        40
+      ],
+      "size": [
+        300,
+        180
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "api_key",
+          "type": "STRING",
+          "widget": {
+            "name": "api_key"
+          },
+          "link": null
+        },
+        {
+          "name": "base_url",
+          "type": "STRING",
+          "widget": {
+            "name": "base_url"
+          },
+          "link": null
+        },
+        {
+          "name": "provider_type",
+          "type": "COMBO",
+          "widget": {
+            "name": "provider_type"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CUSTOM_PROVIDER",
+          "type": "CUSTOM_PROVIDER",
+          "links": [
+            1
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "APIcaller_Settings"
+      },
+      "widgets_values": [
+        "",
+        "",
+        "lingke"
+      ],
+      "title": "云端视频账号（填Key）",
+      "color": "#2f4f2f",
+      "bgcolor": "#2f4f2f30"
+    },
+    {
+      "id": 2,
+      "type": "LoadImage",
+      "pos": [
+        360,
+        40
+      ],
+      "size": [
+        300,
+        300
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "widget": {
+            "name": "image"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            2
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        ""
+      ],
+      "title": "数字人参考图（长相）",
+      "color": "#2f3f5f",
+      "bgcolor": "#2f3f5f30"
+    },
+    {
+      "id": 5,
+      "type": "LoadAudio",
+      "pos": [
+        360,
+        300
+      ],
+      "size": [
+        300,
+        90
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "audio",
+          "type": "AUDIO",
+          "widget": {
+            "name": "audio"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "AUDIO",
+          "type": "AUDIO",
+          "links": [
+            3
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadAudio"
+      },
+      "widgets_values": [
+        ""
+      ],
+      "title": "配音音频（说话内容）",
+      "color": "#5f3f2f",
+      "bgcolor": "#5f3f2f30"
+    },
+    {
+      "id": 3,
+      "type": "APIcaller_Seedance2Video",
+      "pos": [
+        700,
+        40
+      ],
+      "size": [
+        360,
+        420
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "prompt"
+          },
+          "link": null
+        },
+        {
+          "name": "custom_provider",
+          "type": "CUSTOM_PROVIDER",
+          "link": 1
+        },
+        {
+          "name": "reference_images",
+          "type": "IMAGE",
+          "link": 2
+        },
+        {
+          "name": "first_frame",
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "last_frame",
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "reference_video1",
+          "type": "VIDEO",
+          "link": null
+        },
+        {
+          "name": "reference_video2",
+          "type": "VIDEO",
+          "link": null
+        },
+        {
+          "name": "reference_video3",
+          "type": "VIDEO",
+          "link": null
+        },
+        {
+          "name": "reference_video4",
+          "type": "VIDEO",
+          "link": null
+        },
+        {
+          "name": "reference_video5",
+          "type": "VIDEO",
+          "link": null
+        },
+        {
+          "name": "reference_audio1",
+          "type": "AUDIO",
+          "link": 3
+        },
+        {
+          "name": "reference_audio2",
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "name": "reference_audio3",
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "name": "reference_audio4",
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "name": "reference_audio5",
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "name": "image_urls",
+          "type": "STRING",
+          "widget": {
+            "name": "image_urls"
+          },
+          "link": null
+        },
+        {
+          "name": "first_frame_url",
+          "type": "STRING",
+          "widget": {
+            "name": "first_frame_url"
+          },
+          "link": null
+        },
+        {
+          "name": "last_frame_url",
+          "type": "STRING",
+          "widget": {
+            "name": "last_frame_url"
+          },
+          "link": null
+        },
+        {
+          "name": "video_urls",
+          "type": "STRING",
+          "widget": {
+            "name": "video_urls"
+          },
+          "link": null
+        },
+        {
+          "name": "audio_urls",
+          "type": "STRING",
+          "widget": {
+            "name": "audio_urls"
+          },
+          "link": null
+        },
+        {
+          "name": "aspect_ratio",
+          "type": "COMBO",
+          "widget": {
+            "name": "aspect_ratio"
+          },
+          "link": null
+        },
+        {
+          "name": "resolution",
+          "type": "COMBO",
+          "widget": {
+            "name": "resolution"
+          },
+          "link": null
+        },
+        {
+          "name": "video_length",
+          "type": "INT",
+          "widget": {
+            "name": "video_length"
+          },
+          "link": null
+        },
+        {
+          "name": "generate_audio",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "generate_audio"
+          },
+          "link": null
+        },
+        {
+          "name": "add_watermark",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "add_watermark"
+          },
+          "link": null
+        },
+        {
+          "name": "use_seedance_fast",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "use_seedance_fast"
+          },
+          "link": null
+        },
+        {
+          "name": "video_trim",
+          "type": "STRING",
+          "widget": {
+            "name": "video_trim"
+          },
+          "link": null
+        },
+        {
+          "name": "audio_trim",
+          "type": "STRING",
+          "widget": {
+            "name": "audio_trim"
+          },
+          "link": null
+        },
+        {
+          "name": "provider_list",
+          "type": "STRING",
+          "widget": {
+            "name": "provider_list"
+          },
+          "link": null
+        },
+        {
+          "name": "poll_interval",
+          "type": "INT",
+          "widget": {
+            "name": "poll_interval"
+          },
+          "link": null
+        },
+        {
+          "name": "max_poll_minutes",
+          "type": "INT",
+          "widget": {
+            "name": "max_poll_minutes"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "links": [
+            4
+          ],
+          "slot_index": 0
+        },
+        {
+          "name": "task_id",
+          "type": "STRING",
+          "links": null,
+          "slot_index": 1
+        },
+        {
+          "name": "video_url",
+          "type": "STRING",
+          "links": null,
+          "slot_index": 2
+        },
+        {
+          "name": "status",
+          "type": "STRING",
+          "links": null,
+          "slot_index": 3
+        },
+        {
+          "name": "response",
+          "type": "STRING",
+          "links": null,
+          "slot_index": 4
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "APIcaller_Seedance2Video"
+      },
+      "widgets_values": [
+        "（写口播内容）例如：大家好，今天给大家介绍一款新产品，它的优点是……",
+        "[]",
+        "",
+        "",
+        "[]",
+        "[]",
+        "9:16",
+        "720P",
+        5,
+        false,
+        false,
+        false,
+        "[]",
+        "[]",
+        "[]",
+        4,
+        20
+      ],
+      "title": "云端对口型视频",
+      "color": "#5f2f5f",
+      "bgcolor": "#5f2f5f30"
+    },
+    {
+      "id": 4,
+      "type": "SaveVideo",
+      "pos": [
+        1100,
+        40
+      ],
+      "size": [
+        300,
+        160
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "link": 4
+        },
+        {
+          "name": "filename_prefix",
+          "type": "STRING",
+          "widget": {
+            "name": "filename_prefix"
+          },
+          "link": null
+        },
+        {
+          "name": "format",
+          "type": "COMBO",
+          "widget": {
+            "name": "format"
+          },
+          "link": null
+        },
+        {
+          "name": "codec",
+          "type": "COMBO",
+          "widget": {
+            "name": "codec"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "SaveVideo"
+      },
+      "widgets_values": [
+        "口播_数字人",
+        "auto",
+        "auto"
+      ],
+      "title": "保存视频素材（不剪辑）",
+      "color": "#3f3f5f",
+      "bgcolor": "#3f3f5f30"
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      3,
+      1,
+      "CUSTOM_PROVIDER"
+    ],
+    [
+      2,
+      2,
+      0,
+      3,
+      2,
+      "IMAGE"
+    ],
+    [
+      3,
+      5,
+      0,
+      3,
+      10,
+      "AUDIO"
+    ],
+    [
+      4,
+      3,
+      0,
+      4,
+      0,
+      "VIDEO"
+    ]
+  ],
+  "groups": [
+    {
+      "title": "① 云端账号：点开这个节点，填云端视频商的 Key",
+      "bounding": [
+        20,
+        10,
+        320,
+        240
+      ],
+      "color": "#2f4f2f",
+      "font_size": 24
+    },
+    {
+      "title": "② 素材：数字人长相图 + 配音音频",
+      "bounding": [
+        360,
+        10,
+        320,
+        460
+      ],
+      "color": "#2f3f5f",
+      "font_size": 24
+    },
+    {
+      "title": "③ 生成：写口播内容，按音频时长填秒数",
+      "bounding": [
+        700,
+        10,
+        360,
+        460
+      ],
+      "color": "#5f2f5f",
+      "font_size": 24
+    },
+    {
+      "title": "④ 输出：视频自动保存到 output 文件夹，不剪辑",
+      "bounding": [
+        1100,
+        10,
+        320,
+        200
+      ],
+      "color": "#3f3f5f",
+      "font_size": 24
+    }
+  ],
+  "config": {},
+  "extra": {},
+  "version": 0.4
+}
